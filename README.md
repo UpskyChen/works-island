@@ -1,4 +1,8 @@
-# 阿喵老師的作品島
+# 阿喵老師的作品島（舊版，已停止更新）
+
+> **正式網站已改為 3D 版：<https://upskychen.github.io/works-island-3d-lab/>（repo：UpskyChen/works-island-3d-lab）。**
+> 2026-12-14 起，本站首頁（`site/index.html`）改成轉址頁，舊網址會自動轉到新站，網址後面的作品代號（例如 `#xikou-3d-campus`）會一起帶過去。
+> 本 repo 不再更新內容；以下說明僅供參考。要恢復舊站，還原 `site/index.html` 即可（舊版也在 git 歷史中）。
 
 阿喵老師（Upsky）的個人作品展示站（v3：2.5D 不規則島嶼版）。純靜態網站：SVG＋CSS＋原生 JavaScript，沒有後端、表單、追蹤或登入，不載入任何外部 CDN 或字體（使用系統字體），也不用 WebGL／Three.js。
 
